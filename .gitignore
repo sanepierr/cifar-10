@@ -1,0 +1,8 @@
+# Repository policy: only track the notebook + figures/
+# Ignore everything, then un-ignore allowed paths (git reads later rules).
+
+*
+!.gitignore
+!CSC3218_CIFAR10_Autonomous_Pipeline.ipynb
+!figures/
+!figures/**/*
